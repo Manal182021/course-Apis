@@ -1,0 +1,324 @@
+{
+  "programming": [
+    {
+      "id": 1,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 1)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$65"
+    },
+    {
+      "id": 2,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 2)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$47"
+    },
+    {
+      "id": 3,
+      "title": "Python for Everybody - Coursera (Edition 3)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$82"
+    },
+    {
+      "id": 4,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 4)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$73"
+    },
+    {
+      "id": 5,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 5)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$40"
+    },
+    {
+      "id": 6,
+      "title": "Python for Everybody - Coursera (Edition 6)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$91"
+    },
+    {
+      "id": 7,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 7)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$50"
+    },
+    {
+      "id": 8,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 8)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$29"
+    },
+    {
+      "id": 9,
+      "title": "Python for Everybody - Coursera (Edition 9)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$76"
+    },
+    {
+      "id": 10,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 10)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$55"
+    },
+    {
+      "id": 11,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 11)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$34"
+    },
+    {
+      "id": 12,
+      "title": "Python for Everybody - Coursera (Edition 12)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$60"
+    },
+    {
+      "id": 13,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 13)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$95"
+    },
+    {
+      "id": 14,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 14)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$22"
+    },
+    {
+      "id": 15,
+      "title": "Python for Everybody - Coursera (Edition 15)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$44"
+    },
+    {
+      "id": 16,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 16)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$72"
+    },
+    {
+      "id": 17,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 17)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$49"
+    },
+    {
+      "id": 18,
+      "title": "Python for Everybody - Coursera (Edition 18)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$64"
+    },
+    {
+      "id": 19,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 19)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$55"
+    },
+    {
+      "id": 20,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 20)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$38"
+    },
+    {
+      "id": 21,
+      "title": "Python for Everybody - Coursera (Edition 21)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$70"
+    },
+    {
+      "id": 22,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 22)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$88"
+    },
+    {
+      "id": 23,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 23)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$31"
+    },
+    {
+      "id": 24,
+      "title": "Python for Everybody - Coursera (Edition 24)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$99"
+    },
+    {
+      "id": 25,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 25)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$41"
+    },
+    {
+      "id": 26,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 26)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$52"
+    },
+    {
+      "id": 27,
+      "title": "Python for Everybody - Coursera (Edition 27)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$62"
+    },
+    {
+      "id": 28,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 28)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$54"
+    },
+    {
+      "id": 29,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 29)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$39"
+    },
+    {
+      "id": 30,
+      "title": "Python for Everybody - Coursera (Edition 30)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$77"
+    },
+    {
+      "id": 31,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 31)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$68"
+    },
+    {
+      "id": 32,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 32)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$43"
+    },
+    {
+      "id": 33,
+      "title": "Python for Everybody - Coursera (Edition 33)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$89"
+    },
+    {
+      "id": 34,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 34)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$58"
+    },
+    {
+      "id": 35,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 35)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$36"
+    },
+    {
+      "id": 36,
+      "title": "Python for Everybody - Coursera (Edition 36)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$74"
+    },
+    {
+      "id": 37,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 37)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$81"
+    },
+    {
+      "id": 38,
+      "title": "Responsive Web Design - FreeCodeCamp (Edition 38)",
+      "description": "Learn HTML, CSS, and responsive web design by building projects step by step.",
+      "image": "https://design-style-guide.freecodecamp.org/downloads/fcc_primary_large.jpg",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "price": "$33"
+    },
+    {
+      "id": 39,
+      "title": "Python for Everybody - Coursera (Edition 39)",
+      "description": "A beginner-friendly course to learn Python programming from scratch.",
+      "image": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-course-photos.s3.amazonaws.com/4b/473250c91f11e8b3e2804c2c5a2bfa/Python-for-Everybody.jpg",
+      "url": "https://www.coursera.org/specializations/python",
+      "price": "$92"
+    },
+    {
+      "id": 40,
+      "title": "Introduction to Computer Science - CS50 (Harvard) (Edition 40)",
+      "description": "Learn the basics of computer science, programming, algorithms, and data structures.",
+      "image": "https://cs50.harvard.edu/x/2024/assets/course-banner.png",
+      "url": "https://cs50.harvard.edu/x/",
+      "price": "$66"
+    }
+  ]
+}
